@@ -15,9 +15,9 @@ Una *skill* es un procedimiento que Claude Code sigue paso a paso cuando la llam
 3. `/commit`: guarda los cambios en *commits* ordenados y los sube.
 4. Abres el PR, que se integra con **Rebase and merge**.
 
-## Instalación (colaboradores)
+## Instalación
 
-El repositorio `onlyfights420/skills` es privado: pide acceso si colaboras en algún proyecto. Ya con acceso:
+El repositorio [`onlyfights420/skills`](https://github.com/onlyfights420/skills) es público: cualquiera puede instalarlas.
 
 ```bash
 git clone git@github.com:onlyfights420/skills.git ~/skills
